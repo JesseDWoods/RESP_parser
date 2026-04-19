@@ -15,6 +15,7 @@ int main(void) {
     RESP_list* result2 = parse_list(input2);
     print_list(result2);
     process_input(result2);
+    free_list(result2);
 
     return EXIT_SUCCESS;
 }
